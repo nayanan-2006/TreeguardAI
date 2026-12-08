@@ -1,0 +1,4 @@
+actual \ predicted,Healthy,Alternaria,Apple-Mosaic
+Healthy,349,29,0
+Alternaria,41,330,8
+Apple-Mosaic,0,2,603

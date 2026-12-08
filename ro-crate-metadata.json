@@ -1,0 +1,793 @@
+{
+"@context": "https://w3id.org/ro/crate/1.2/context",
+"@graph": [
+{
+"@type": "CreativeWork",
+"@id": "ro-crate-metadata.json",
+"conformsTo": { "@id": "https://w3id.org/ro/crate/1.2" },
+"about": { "@id": "https://catalogue.ceh.ac.uk/id/935781e1-9119-4673-bd09-3fc76ae627d5" }
+},
+{
+"@type":"Dataset",
+"name":"Survival and heights of trees planted for forest restoration in South and Southeast Asia",
+"@id": "https://catalogue.ceh.ac.uk/id/935781e1-9119-4673-bd09-3fc76ae627d5",
+"identifier": {"@id": "https://doi.org/10.5285/935781e1-9119-4673-bd09-3fc76ae627d5"},
+"citation":"Banin, L.F., Raine, E.H., Rowland, L.M., Chazdon, R.L., Smith, S.W., Rahman, N.E.B., Butler, A., Philipson, C., Applegate, G.G., Axelsson, E.P., Budiharta, S., Chua, S.C., Cutler, M.E.J., Elliott, S., Gemita, E., Godoong, E., Graham, L.L.B., Hayward, R.M., Hector, A., Ilstedt, U., Jensen, J., Kasinathan, S., Kettle, C.J., Lussetti, D., Manohan, B., Maycock, C., Ngo, K.M., O'Brien, M.J., Osuri, A.M., Reynolds, G., Sauwai, Y., Scheu, S., Silalahi, M., Slade, E.M., Swinfield, T., Wardle, D.A., Wheeler, C., Yeong, K.L., Burslem, D.F.R.P. (2023). Survival and heights of trees planted for forest restoration in South and Southeast Asia. NERC EDS Environmental Information Data Centre. (Dataset). https://doi.org/10.5285/935781e1-9119-4673-bd09-3fc76ae627d5",
+"hasPart": [
+{"@id":
+"data/df_height_nov2022.csv"
+} ,
+{"@id":
+"data/df_study_details.csv"
+} ,
+{"@id":
+"data/df_survival_nov2022.csv"
+} ,
+{"@id":
+"data/height_asgr_nlms.r"
+} ,
+{"@id":
+"data/height_nlm_functions.r"
+} ,
+{"@id":
+"data/script_synthesisanalysis_asgr_mems.r"
+} ,
+{"@id":
+"data/script_synthesisanalysis_mortality_models.r"
+} ,
+{"@id":
+"supporting-documents/eidc_data_description_survival_height.docx"
+} ,
+{"@id":
+"supporting-documents/supporting_info_survival_height.docx"
+} ],
+"description":"This dataset consists of survival and heights of trees planted for forest restoration in South and Southeast Asia and the associated analytical code. The data consists of tree censuses collated from published studies, grey literature and data provided by co-authors, up to/including May 2021. Data are collated from 176 sites in areas where disturbance or clearance of the natural forest had occurred and where trees were then planted and monitored over time. The analyses included here model height growth, extract annual size-standardised growth rates and test the effects of biophysical and climatic conditions and planting regimes on survival and growth. This dataset was created to represent the current state of knowledge on forest restoration outcomes in South and Southeast Asia. This is the full dataset for the survival and height analysis.",
+"isAccessibleForFree": true,
+"datePublished":"2023-12-19",
+"keywords": [
+"disturbance"
+,
+"growth"
+,
+"height"
+,
+"mortality"
+,
+"planted trees"
+,
+"seedlings"
+,
+"size"
+,
+"South Asia"
+,
+"Southeast Asia"
+,
+"sub-tropical"
+,
+"survival"
+,
+"tree species"
+,
+{"@type": "DefinedTerm","@id": "http://www.eionet.europa.eu/gemet/concept/10128","name": "forest ecology","inDefinedTermSet": "https://www.eionet.europa.eu/gemet/" }
+,
+{"@type": "DefinedTerm","@id": "http://www.eionet.europa.eu/gemet/concept/7188","name": "restoration","inDefinedTermSet": "https://www.eionet.europa.eu/gemet/" }
+,
+{"@type": "DefinedTerm","@id": "http://www.eionet.europa.eu/gemet/concept/8664","name": "tree","inDefinedTermSet": "https://www.eionet.europa.eu/gemet/" }
+,
+{"@type": "DefinedTerm","@id": "http://www.eionet.europa.eu/gemet/concept/8685","name": "tropical ecosystem","inDefinedTermSet": "https://www.eionet.europa.eu/gemet/" }
+,
+{"@type": "DefinedTerm","@id": "http://www.eionet.europa.eu/gemet/concept/8687","name": "tropical forest","inDefinedTermSet": "https://www.eionet.europa.eu/gemet/" }
+],
+"creator": [
+{"@id": "https://orcid.org/0000-0002-1168-3914"},
+{"@id": "https://orcid.org/0000-0002-0811-6118"},
+{"@id": "https://orcid.org/0000-0002-0774-3216"},
+{"@id": "https://orcid.org/0000-0002-7349-5687"},
+{"@id": "https://orcid.org/0000-0001-9396-6610"},
+{"@id": "https://orcid.org/0000-0002-6274-1205"},
+{"@id": "#creator6"},
+{"@id": "https://orcid.org/0000-0001-8987-7260"},
+{"@id": "#creator8"},
+{"@id": "https://orcid.org/0000-0002-0906-8365"},
+{"@id": "https://orcid.org/0000-0002-5350-2966"},
+{"@id": "#creator11"},
+{"@id": "https://orcid.org/0000-0002-3893-1068"},
+{"@id": "https://orcid.org/0000-0002-5846-3353"},
+{"@id": "https://orcid.org/0000-0003-0141-2480"},
+{"@id": "https://orcid.org/0000-0002-2446-8199"},
+{"@id": "https://orcid.org/0000-0002-9807-4360"},
+{"@id": "https://orcid.org/0000-0002-9653-225X"},
+{"@id": "https://orcid.org/0000-0002-1309-7716"},
+{"@id": "https://orcid.org/0000-0002-5005-2568"},
+{"@id": "#creator20"},
+{"@id": "#creator21"},
+{"@id": "https://orcid.org/0000-0002-9476-0136"},
+{"@id": "#creator23"},
+{"@id": "#creator24"},
+{"@id": "https://orcid.org/0000-0002-4368-2545"},
+{"@id": "https://orcid.org/0000-0001-8273-6158"},
+{"@id": "https://orcid.org/0000-0003-0943-8423"},
+{"@id": "https://orcid.org/0000-0001-9909-5633"},
+{"@id": "#creator29"},
+{"@id": "#creator30"},
+{"@id": "https://orcid.org/0000-0003-4350-9520"},
+{"@id": "#creator32"},
+{"@id": "https://orcid.org/0000-0002-6108-1196"},
+{"@id": "https://orcid.org/0000-0001-9354-5090"},
+{"@id": "#creator35"},
+{"@id": "https://orcid.org/0000-0003-4149-5997"},
+{"@id": "https://orcid.org/0000-0001-8193-2130"},
+{"@id": "https://orcid.org/0000-0001-6033-0990"}
+],
+"temporalCoverage":[
+"/2021-05-31" ],
+"spatialCoverage": [ {"@id": "#bbox0"}],
+"funding": [{"@id": "#fund0"}
+],
+"license": {"@id": "https://spdx.org/licenses/OGL-UK-3.0"},
+"distribution": [ {"@id": "#distribution0"}],
+"publisher":{"@id":"https://ror.org/04xw4m193"},
+"provider" : {"@id":"https://ror.org/04xw4m193"},
+"includedInDataCatalog":{ "@id": "#eidc-dataCatalogue"}
+},
+{
+"@id": "#eidc-dataCatalogue",
+"@type":"DataCatalog",
+"name":"Environmental Information Data Centre",
+"alternateName":"EIDC",
+"url":"https://catalogue.ceh.ac.uk/eidc/documents"
+},
+{
+"@id": "https://ror.org/04xw4m193",
+"@type":"Organization",
+"name":"NERC EDS Environmental Information Data Centre",
+"email": "info@eidc.ac.uk"
+}
+,{
+"@id": "https://spdx.org/licenses/OGL-UK-3.0",
+"@type": "CreativeWork",
+"name": "Open Government Licence v3",
+"alternateName":"OGL-UK-3.0",
+"sameAs": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+}
+,{
+"@id": "https://doi.org/10.5285/935781e1-9119-4673-bd09-3fc76ae627d5",
+"@type":"PropertyValue",
+"propertyID": "https://registry.identifiers.org/registry/doi",
+"value": "10.5285/935781e1-9119-4673-bd09-3fc76ae627d5",
+"url": "https://doi.org/10.5285/935781e1-9119-4673-bd09-3fc76ae627d5"
+}
+, {
+"@id": "#bbox0",
+"@type":"Place",
+"geo": {
+"@id": "#geoshape0"
+}
+},
+{
+"@id": "#geoshape0",
+"@type": "GeoShape",
+"box":"87.539 -12.897, 165.234 32.25"
+}
+,
+{
+"@id": "https://orcid.org/0000-0002-1168-3914",
+"@type": "Person",
+"name": "Banin, L.F."
+, "familyName": "Banin"
+, "givenName": "L.F."
+,"affiliation":{
+"@id": "https://ror.org/00pggkr55"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-0811-6118",
+"@type": "Person",
+"name": "Raine, E.H."
+, "familyName": "Raine"
+, "givenName": "E.H."
+,"affiliation":{
+"@id": "https://ror.org/00pggkr55"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-0774-3216",
+"@type": "Person",
+"name": "Rowland, L.M."
+, "familyName": "Rowland"
+, "givenName": "L.M."
+,"affiliation":{
+"@id": "https://ror.org/03yghzc09"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-7349-5687",
+"@type": "Person",
+"name": "Chazdon, R.L."
+, "familyName": "Chazdon"
+, "givenName": "R.L."
+,"affiliation":{
+"@id": "https://ror.org/016gb9e15"
+}
+},
+{
+"@id": "https://orcid.org/0000-0001-9396-6610",
+"@type": "Person",
+"name": "Smith, S.W."
+, "familyName": "Smith"
+, "givenName": "S.W."
+,"affiliation":{
+"@id": "https://ror.org/02e7b5302"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-6274-1205",
+"@type": "Person",
+"name": "Rahman, N.E.B."
+, "familyName": "Rahman"
+, "givenName": "N.E.B."
+,"affiliation":{
+"@id": "https://ror.org/02e7b5302"
+}
+},
+{
+"@id": "#creator6",
+"@type": "Person",
+"name": "Butler, A."
+, "familyName": "Butler"
+, "givenName": "A."
+,"affiliation":{
+"@id": "https://ror.org/03jwrz939"
+}
+},
+{
+"@id": "https://orcid.org/0000-0001-8987-7260",
+"@type": "Person",
+"name": "Philipson, C."
+, "familyName": "Philipson"
+, "givenName": "C."
+,"affiliation":{
+"@id": "https://ror.org/005mzjw74"
+}
+},
+{
+"@id": "#creator8",
+"@type": "Person",
+"name": "Applegate, G.G."
+, "familyName": "Applegate"
+, "givenName": "G.G."
+,"affiliation":{
+"@id": "https://ror.org/016gb9e15"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-0906-8365",
+"@type": "Person",
+"name": "Axelsson, E.P."
+, "familyName": "Axelsson"
+, "givenName": "E.P."
+,"affiliation":{
+"@id": "https://ror.org/02yy8x990"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-5350-2966",
+"@type": "Person",
+"name": "Budiharta, S."
+, "familyName": "Budiharta"
+, "givenName": "S."
+,"affiliation":{
+"@id": "https://ror.org/02hmjzt55"
+}
+},
+{
+"@id": "#creator11",
+"@type": "Person",
+"name": "Chua, S.C."
+, "familyName": "Chua"
+, "givenName": "S.C."
+,"affiliation":{
+"@id": "https://ror.org/01tgyzw49"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-3893-1068",
+"@type": "Person",
+"name": "Cutler, M.E.J."
+, "familyName": "Cutler"
+, "givenName": "M.E.J."
+,"affiliation":{
+"@id": "https://ror.org/03h2bxq36"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-5846-3353",
+"@type": "Person",
+"name": "Elliott, S."
+, "familyName": "Elliott"
+, "givenName": "S."
+,"affiliation":{
+"@id": "https://ror.org/05m2fqn25"
+}
+},
+{
+"@id": "https://orcid.org/0000-0003-0141-2480",
+"@type": "Person",
+"name": "Gemita, E."
+, "familyName": "Gemita"
+, "givenName": "E."
+,"affiliation":{
+"@type":"Organization",
+"name":"PT Restorasi Ekosistem Indonesia"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-2446-8199",
+"@type": "Person",
+"name": "Godoong, E."
+, "familyName": "Godoong"
+, "givenName": "E."
+,"affiliation":{
+"@id": "https://ror.org/040v70252"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-9807-4360",
+"@type": "Person",
+"name": "Graham, L.L.B."
+, "familyName": "Graham"
+, "givenName": "L.L.B."
+,"affiliation":{
+"@id": "https://ror.org/050351d24"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-9653-225X",
+"@type": "Person",
+"name": "Hayward, R.M."
+, "familyName": "Hayward"
+, "givenName": "R.M."
+,"affiliation":{
+"@id": "https://ror.org/045wgfr59"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-1309-7716",
+"@type": "Person",
+"name": "Hector, A."
+, "familyName": "Hector"
+, "givenName": "A."
+,"affiliation":{
+"@id": "https://ror.org/052gg0110"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-5005-2568",
+"@type": "Person",
+"name": "Ilstedt, U."
+, "familyName": "Ilstedt"
+, "givenName": "U."
+,"affiliation":{
+"@id": "https://ror.org/02yy8x990"
+}
+},
+{
+"@id": "#creator20",
+"@type": "Person",
+"name": "Jensen, J."
+, "familyName": "Jensen"
+, "givenName": "J."
+,"affiliation":{
+"@id": "https://ror.org/02yy8x990"
+}
+},
+{
+"@id": "#creator21",
+"@type": "Person",
+"name": "Kasinathan, S."
+, "familyName": "Kasinathan"
+, "givenName": "S."
+,"affiliation":{
+"@id": "https://ror.org/00ytjke60"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-9476-0136",
+"@type": "Person",
+"name": "Kettle, C.J."
+, "familyName": "Kettle"
+, "givenName": "C.J."
+,"affiliation":{
+"@type":"Organization",
+"name":"Bioversity International"
+}
+},
+{
+"@id": "#creator23",
+"@type": "Person",
+"name": "Lussetti, D."
+, "familyName": "Lussetti"
+, "givenName": "D."
+,"affiliation":{
+"@id": "https://ror.org/02yy8x990"
+}
+},
+{
+"@id": "#creator24",
+"@type": "Person",
+"name": "Manohan, B."
+, "familyName": "Manohan"
+, "givenName": "B."
+,"affiliation":{
+"@id": "https://ror.org/05m2fqn25"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-4368-2545",
+"@type": "Person",
+"name": "Maycock, C."
+, "familyName": "Maycock"
+, "givenName": "C."
+,"affiliation":{
+"@type":"Organization",
+"name":"Forever Sabah"
+}
+},
+{
+"@id": "https://orcid.org/0000-0001-8273-6158",
+"@type": "Person",
+"name": "Ngo, K.M."
+, "familyName": "Ngo"
+, "givenName": "K.M."
+,"affiliation":{
+"@id": "https://ror.org/02e7b5302"
+}
+},
+{
+"@id": "https://orcid.org/0000-0003-0943-8423",
+"@type": "Person",
+"name": "O'Brien, M.J."
+, "familyName": "O'Brien"
+, "givenName": "M.J."
+,"affiliation":{
+"@type":"Organization",
+"name":"Universidad Rey Juan Carlos"
+}
+},
+{
+"@id": "https://orcid.org/0000-0001-9909-5633",
+"@type": "Person",
+"name": "Osuri, A.M."
+, "familyName": "Osuri"
+, "givenName": "A.M."
+,"affiliation":{
+"@id": "https://ror.org/00ytjke60"
+}
+},
+{
+"@id": "#creator29",
+"@type": "Person",
+"name": "Reynolds, G."
+, "familyName": "Reynolds"
+, "givenName": "G."
+,"affiliation":{
+"@type":"Organization",
+"name":"South East Asia Rainforest Research Partnership"
+}
+},
+{
+"@id": "#creator30",
+"@type": "Person",
+"name": "Sauwai, Y."
+, "familyName": "Sauwai"
+, "givenName": "Y."
+,"affiliation":{
+"@type":"Organization",
+"name":"Yayasan Sabah Group"
+}
+},
+{
+"@id": "https://orcid.org/0000-0003-4350-9520",
+"@type": "Person",
+"name": "Scheu, S."
+, "familyName": "Scheu"
+, "givenName": "S."
+,"affiliation":{
+"@id": "https://ror.org/01y9bpm73"
+}
+},
+{
+"@id": "#creator32",
+"@type": "Person",
+"name": "Silalahi, M."
+, "familyName": "Silalahi"
+, "givenName": "M."
+,"affiliation":{
+"@type":"Organization",
+"name":"PT Restorasi Ekosistem Indonesia"
+}
+},
+{
+"@id": "https://orcid.org/0000-0002-6108-1196",
+"@type": "Person",
+"name": "Slade, E.M."
+, "familyName": "Slade"
+, "givenName": "E.M."
+,"affiliation":{
+"@id": "https://ror.org/02e7b5302"
+}
+},
+{
+"@id": "https://orcid.org/0000-0001-9354-5090",
+"@type": "Person",
+"name": "Swinfield, T."
+, "familyName": "Swinfield"
+, "givenName": "T."
+,"affiliation":{
+"@id": "https://ror.org/013meh722"
+}
+},
+{
+"@id": "#creator35",
+"@type": "Person",
+"name": "Wardle, D.A."
+, "familyName": "Wardle"
+, "givenName": "D.A."
+,"affiliation":{
+"@id": "https://ror.org/02e7b5302"
+}
+},
+{
+"@id": "https://orcid.org/0000-0003-4149-5997",
+"@type": "Person",
+"name": "Wheeler, C."
+, "familyName": "Wheeler"
+, "givenName": "C."
+,"affiliation":{
+"@id": "https://ror.org/013meh722"
+}
+},
+{
+"@id": "https://orcid.org/0000-0001-8193-2130",
+"@type": "Person",
+"name": "Yeong, K.L."
+, "familyName": "Yeong"
+, "givenName": "K.L."
+,"affiliation":{
+"@id": "https://ror.org/05krs5044"
+}
+},
+{
+"@id": "https://orcid.org/0000-0001-6033-0990",
+"@type": "Person",
+"name": "Burslem, D.F.R.P."
+, "familyName": "Burslem"
+, "givenName": "D.F.R.P."
+,"affiliation":{
+"@id": "https://ror.org/016476m91"
+}
+}
+, {
+"@id": "#fund0",
+"@type": "MonetaryGrant"
+,"identifier": "NE/T005092/1"
+,"funder": {"@id": "https://ror.org/02b5d8509"}
+}
+,{
+"@id": "https://ror.org/02b5d8509",
+"@type": "Organization"
+,"name": "Natural Environment Research Council"
+}
+, {
+"@id":
+"data/df_height_nov2022.csv"
+,"name": "df_height_nov2022.csv","@type": "File"
+,"encodingFormat": "text/csv"
+,"sha256": "3de0179c259853cc39a17d3c5545d36450cf818fab4477a76d88abb7f131db10"
+,"lastModified": "2023-12-19T10:18:06"
+,"bytes": 1697922
+,"contentUrl": "data/df_height_nov2022.csv"
+}
+, {
+"@id":
+"data/df_study_details.csv"
+,"name": "df_study_details.csv","@type": "File"
+,"encodingFormat": "text/csv"
+,"sha256": "067f17f16d3f175d541f78836b2d19359ed670ff1855dcd85e37477ffda84c35"
+,"lastModified": "2023-12-19T10:18:08"
+,"bytes": 60333
+,"contentUrl": "data/df_study_details.csv"
+}
+, {
+"@id":
+"data/df_survival_nov2022.csv"
+,"name": "df_survival_nov2022.csv","@type": "File"
+,"encodingFormat": "text/csv"
+,"sha256": "bd994b9dc8054450832fb0ae5abc6d2404245ac40927da0866a99b0a9a7c8cfc"
+,"lastModified": "2023-12-19T10:18:18"
+,"bytes": 1417465
+,"contentUrl": "data/df_survival_nov2022.csv"
+}
+, {
+"@id":
+"data/height_asgr_nlms.r"
+,"name": "height_asgr_nlms.r","@type": "File"
+,"sha256": "c3c799400898d9adc088f6e0e94ea22f7bb66a53d193dea7f1a7af19963a7d26"
+,"lastModified": "2023-12-19T10:18:20"
+,"bytes": 27198
+,"contentUrl": "data/height_asgr_nlms.r"
+}
+, {
+"@id":
+"data/height_nlm_functions.r"
+,"name": "height_nlm_functions.r","@type": "File"
+,"sha256": "822b7c428fd47a924fa2de2dea810f63f4e9a1772d083693dc9a585eb72684f7"
+,"lastModified": "2023-12-19T10:18:55"
+,"bytes": 4641
+,"contentUrl": "data/height_nlm_functions.r"
+}
+, {
+"@id":
+"data/script_synthesisanalysis_asgr_mems.r"
+,"name": "script_synthesisanalysis_asgr_mems.r","@type": "File"
+,"sha256": "9ca973434a81696328040e33cb531e68c09fd5bf312de49864f7d9d95897d07c"
+,"lastModified": "2023-12-19T10:18:57"
+,"bytes": 16131
+,"contentUrl": "data/script_synthesisanalysis_asgr_mems.r"
+}
+, {
+"@id":
+"data/script_synthesisanalysis_mortality_models.r"
+,"name": "script_synthesisanalysis_mortality_models.r","@type": "File"
+,"sha256": "76a2c2258dce20c2c7831cca327787944af5c3a7446a40933dfb41a7c7570ffb"
+,"lastModified": "2023-12-19T10:19:07"
+,"bytes": 14820
+,"contentUrl": "data/script_synthesisanalysis_mortality_models.r"
+}
+, {
+"@id":
+"supporting-documents/eidc_data_description_survival_height.docx"
+,"name": "eidc_data_description_survival_height.docx","@type": "File"
+,"sha256": "6cfebc86b45d33f2f9e15beb8672a343771c7c25e44ef3137b476e342cfeb639"
+,"lastModified": "2023-12-19T10:16:15"
+,"bytes": 25371
+,"contentUrl": "supporting-documents/eidc_data_description_survival_height.docx"
+}
+, {
+"@id":
+"supporting-documents/supporting_info_survival_height.docx"
+,"name": "supporting_info_survival_height.docx","@type": "File"
+,"sha256": "743cade960452dde206434245dd2c4143d9ce19335e90f9e3a4e6473eac0698a"
+,"lastModified": "2023-12-19T10:16:42"
+,"bytes": 145660
+,"contentUrl": "supporting-documents/supporting_info_survival_height.docx"
+}
+, {
+"@id": "#distribution0",
+"@type":"DataDownload",
+"contentUrl":"https://data-package.ceh.ac.uk/data/935781e1-9119-4673-bd09-3fc76ae627d5"
+,"encodingFormat":"application/zip"
+}
+, {
+"@id": "https://ror.org/00pggkr55",
+"@type": "Organization",
+"name": "UK Centre for Ecology & Hydrology",
+"identifier": "https://ror.org/00pggkr55"
+},
+{
+"@id": "https://ror.org/03yghzc09",
+"@type": "Organization",
+"name": "University of Exeter",
+"identifier": "https://ror.org/03yghzc09"
+},
+{
+"@id": "https://ror.org/016gb9e15",
+"@type": "Organization",
+"name": "University of Sunshine Coast",
+"identifier": "https://ror.org/016gb9e15"
+},
+{
+"@id": "https://ror.org/02e7b5302",
+"@type": "Organization",
+"name": "Nanyang Technological University",
+"identifier": "https://ror.org/02e7b5302"
+},
+{
+"@id": "https://ror.org/03jwrz939",
+"@type": "Organization",
+"name": "Biomathematics and Statistics Scotland",
+"identifier": "https://ror.org/03jwrz939"
+},
+{
+"@id": "https://ror.org/005mzjw74",
+"@type": "Organization",
+"name": "Permian Global Research Limited",
+"identifier": "https://ror.org/005mzjw74"
+},
+{
+"@id": "https://ror.org/02yy8x990",
+"@type": "Organization",
+"name": "Swedish University of Agricultural Sciences",
+"identifier": "https://ror.org/02yy8x990"
+},
+{
+"@id": "https://ror.org/02hmjzt55",
+"@type": "Organization",
+"name": "National Agency for Research and Innovation (BRIN)",
+"identifier": "https://ror.org/02hmjzt55"
+},
+{
+"@id": "https://ror.org/01tgyzw49",
+"@type": "Organization",
+"name": "National University of Singapore",
+"identifier": "https://ror.org/01tgyzw49"
+},
+{
+"@id": "https://ror.org/03h2bxq36",
+"@type": "Organization",
+"name": "University of Dundee",
+"identifier": "https://ror.org/03h2bxq36"
+},
+{
+"@id": "https://ror.org/05m2fqn25",
+"@type": "Organization",
+"name": "Chiang Mai University",
+"identifier": "https://ror.org/05m2fqn25"
+},
+{
+"@id": "https://ror.org/040v70252",
+"@type": "Organization",
+"name": "Universiti Malaysia Sabah",
+"identifier": "https://ror.org/040v70252"
+},
+{
+"@id": "https://ror.org/050351d24",
+"@type": "Organization",
+"name": "Borneo Orangutan Survival Foundation",
+"identifier": "https://ror.org/050351d24"
+},
+{
+"@id": "https://ror.org/045wgfr59",
+"@type": "Organization",
+"name": "University of Stirling",
+"identifier": "https://ror.org/045wgfr59"
+},
+{
+"@id": "https://ror.org/052gg0110",
+"@type": "Organization",
+"name": "University of Oxford",
+"identifier": "https://ror.org/052gg0110"
+},
+{
+"@id": "https://ror.org/00ytjke60",
+"@type": "Organization",
+"name": "Nature Conservation Foundation",
+"identifier": "https://ror.org/00ytjke60"
+},
+{
+"@id": "https://ror.org/01y9bpm73",
+"@type": "Organization",
+"name": "University of Göttingen",
+"identifier": "https://ror.org/01y9bpm73"
+},
+{
+"@id": "https://ror.org/013meh722",
+"@type": "Organization",
+"name": "University of Cambridge",
+"identifier": "https://ror.org/013meh722"
+},
+{
+"@id": "https://ror.org/05krs5044",
+"@type": "Organization",
+"name": "University of Sheffield",
+"identifier": "https://ror.org/05krs5044"
+},
+{
+"@id": "https://ror.org/016476m91",
+"@type": "Organization",
+"name": "University of Aberdeen",
+"identifier": "https://ror.org/016476m91"
+}
+]
+}

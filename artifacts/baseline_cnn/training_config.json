@@ -1,0 +1,54 @@
+{
+  "model": "compact sequential CNN",
+  "class_names": [
+    "Healthy",
+    "Alternaria",
+    "Apple-Mosaic"
+  ],
+  "image_size": [
+    224,
+    224,
+    3
+  ],
+  "batch_size": 32,
+  "maximum_epochs": 20,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "loss": "sparse_categorical_crossentropy",
+  "metrics": [
+    "accuracy"
+  ],
+  "random_seed": 20261202,
+  "preprocessing": "RGB images resized to 224x224; model Rescaling(1/255) maps pixels from [0,255] to [0,1].",
+  "train_counts": {
+    "Healthy": 1766,
+    "Alternaria": 1766,
+    "Apple-Mosaic": 2826
+  },
+  "validation_counts": {
+    "Healthy": 379,
+    "Alternaria": 378,
+    "Apple-Mosaic": 606
+  },
+  "test_counts_from_prior_verified_report": {
+    "Healthy": 378,
+    "Alternaria": 379,
+    "Apple-Mosaic": 605
+  },
+  "test_data_accessed": false,
+  "augmentation": "none",
+  "device": "CPU",
+  "early_stopping": {
+    "monitor": "val_loss",
+    "patience": 4,
+    "restore_best_weights": true
+  },
+  "model_checkpoint": {
+    "monitor": "val_loss",
+    "save_best_only": true,
+    "save_weights_only": false
+  },
+  "actual_epochs": 18,
+  "training_duration_seconds": 1390.9101515999937,
+  "early_stopping_triggered": true
+}

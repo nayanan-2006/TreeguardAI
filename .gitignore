@@ -1,0 +1,56 @@
+# Python environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# SQLite databases and migration artifacts
+*.db
+*.sqlite
+*.sqlite3
+.migration-test/
+migration_test_environment/
+
+# Datasets
+dataset/
+prepared_dataset/
+
+# Trained model artifacts
+*.keras
+
+# Local environment and secret files
+.env
+.env.*
+.envrc
+*.env
+*.env.local
+*.local.env
+
+# Operating systems and IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Logs, temporary files, and editor backups
+*.log
+*.tmp
+*.temp
+*~
+*.bak
+*.swp
+*.swo
+*.orig

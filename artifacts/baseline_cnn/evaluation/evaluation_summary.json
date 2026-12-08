@@ -1,0 +1,116 @@
+{
+  "evaluation_timestamp_utc": "2026-12-02T19:03:30.144183+00:00",
+  "status": "PASS",
+  "model_path": "C:\\Users\\nayan\\TreeguardAi\\artifacts\\baseline_cnn\\baseline_cnn_best.keras",
+  "model_sha256_before": "529500D7BD5E1F94A2EE0BF2ACC633C7E1A55CA000238FF0F12B0D0AE426F856",
+  "model_sha256_after": "529500D7BD5E1F94A2EE0BF2ACC633C7E1A55CA000238FF0F12B0D0AE426F856",
+  "model_sha256_unchanged": true,
+  "model_input_shape": [
+    null,
+    224,
+    224,
+    3
+  ],
+  "model_output_shape": [
+    null,
+    3
+  ],
+  "database_sha256_before": "C7BF5FD24A6AB44D82205D8CAB8FFBDE7AF5E3B4FFDD743C6A76AC2A7B80B3A9",
+  "database_sha256_after": "C7BF5FD24A6AB44D82205D8CAB8FFBDE7AF5E3B4FFDD743C6A76AC2A7B80B3A9",
+  "database_sha256_expected": "C7BF5FD24A6AB44D82205D8CAB8FFBDE7AF5E3B4FFDD743C6A76AC2A7B80B3A9",
+  "database_integrity_pass": true,
+  "device": "CPU",
+  "class_mapping": {
+    "0": "Healthy",
+    "1": "Alternaria",
+    "2": "Apple-Mosaic"
+  },
+  "class_counts": {
+    "Healthy": 378,
+    "Alternaria": 379,
+    "Apple-Mosaic": 605
+  },
+  "total_images_evaluated": 1362,
+  "successful_recovery_prediction_passes": 1,
+  "prior_failed_artifact_attempt_prediction_passes": 1,
+  "predictions_finite": true,
+  "probability_sums_approximately_one": true,
+  "accuracy": 0.9412628487518355,
+  "loss_sparse_categorical_crossentropy": 0.16516359150409698,
+  "correct": 1282,
+  "incorrect": 80,
+  "per_class": {
+    "Healthy": {
+      "precision": 0.8948717948717949,
+      "recall": 0.9232804232804233,
+      "f1_score": 0.9088541666666667,
+      "support": 378
+    },
+    "Alternaria": {
+      "precision": 0.9141274238227147,
+      "recall": 0.8707124010554089,
+      "f1_score": 0.891891891891892,
+      "support": 379
+    },
+    "Apple-Mosaic": {
+      "precision": 0.9869067103109657,
+      "recall": 0.996694214876033,
+      "f1_score": 0.9917763157894738,
+      "support": 605
+    }
+  },
+  "macro_average": {
+    "precision": 0.9319686430018251,
+    "recall": 0.9302290130706218,
+    "f1_score": 0.9308407914493442
+  },
+  "weighted_average": {
+    "precision": 0.9411118882734812,
+    "recall": 0.9412628487518355,
+    "f1_score": 0.9409681153301459
+  },
+  "confusion_matrix_actual_rows_predicted_columns": [
+    [
+      349,
+      29,
+      0
+    ],
+    [
+      41,
+      330,
+      8
+    ],
+    [
+      0,
+      2,
+      603
+    ]
+  ],
+  "misclassification_patterns_descending": [
+    {
+      "actual": "Alternaria",
+      "predicted": "Healthy",
+      "count": 41
+    },
+    {
+      "actual": "Healthy",
+      "predicted": "Alternaria",
+      "count": 29
+    },
+    {
+      "actual": "Alternaria",
+      "predicted": "Apple-Mosaic",
+      "count": 8
+    },
+    {
+      "actual": "Apple-Mosaic",
+      "predicted": "Alternaria",
+      "count": 2
+    }
+  ],
+  "zero_division_handling": "Undefined precision/recall/F1 is set to 0; all actual test classes have support.",
+  "preprocessing": "RGB, resize 224x224, saved model Rescaling(1/255), no augmentation, no full-dataset caching.",
+  "test_images_only": true,
+  "training_validation_images_accessed": false,
+  "recovery_note": "A previous inference pass completed but artifact writing failed; this report is from the authorized recovery pass. Each image was predicted once in this report's pass."
+}
